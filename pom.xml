@@ -4,18 +4,31 @@
   <parent>
     <groupId>org.avaje</groupId>
     <artifactId>java11-oss</artifactId>
-    <version>3.10</version>
+    <version>3.12</version>
+    <relativePath/>
   </parent>
 
   <groupId>io.avaje</groupId>
-  <artifactId>avaje-config-reactor</artifactId>
+  <artifactId>tests-config-reactor</artifactId>
   <version>1</version>
   <packaging>pom</packaging>
-  <name>avaje config reactor</name>
 
   <modules>
     <module>avaje-config</module>
+<!--    <module>tests</module>-->
   </modules>
+
+<!--  <profiles>-->
+<!--    <profile>-->
+<!--      <id>central</id>-->
+<!--    </profile>-->
+<!--    <profile>-->
+<!--      <id>native</id>-->
+<!--      <modules>-->
+<!--        <module>tests</module>-->
+<!--      </modules>-->
+<!--    </profile>-->
+<!--  </profiles>-->
 
 </project>
 
