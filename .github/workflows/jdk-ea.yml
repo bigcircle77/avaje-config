@@ -2,6 +2,7 @@
 name: avaje-config EA
 
 on:
+  pull_request:
   workflow_dispatch:
   schedule:
     - cron: '48 0 * * 6'
